@@ -1,0 +1,23 @@
+.DS_Store
+.idea/
+.vscode/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+venv/
+.env*
+*.o
+*.so
+*.dylib
+build/
+dist/
+.cache/
+scratch/
+sessions/
+local-data/
+
+# External study records remain local
+raw/
+holdout/

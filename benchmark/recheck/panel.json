@@ -1,0 +1,86 @@
+[
+  {
+    "task": "dilution",
+    "group": "recheck/material",
+    "n": 270,
+    "tol": 0.005,
+    "sha256": "de1c035ad06731a4eb609735ca959c993a0130c53dcb4631ff8733d231d60d59"
+  },
+  {
+    "task": "magnet_3e6",
+    "group": "recheck/material",
+    "n": 503,
+    "tol": 20.0,
+    "sha256": "03af7beefa8765bd517e55bb24d3bcb1a4bcd1c60cbb77eac6f9aac684e62b6f"
+  },
+  {
+    "task": "turning_ra",
+    "group": "recheck/material",
+    "n": 180,
+    "tol": 0.1,
+    "sha256": "8db283dd7bcba65329782cf1e8b608864d5b1fbd9c5eaf419f0bba20d6f7b6c8"
+  },
+  {
+    "task": "methane_cv",
+    "group": "recheck/bench",
+    "n": 283,
+    "tol": 2.0,
+    "sha256": "722241d9592665d96c350f17133a98f87f94974e64cff8d8a0fc8514745e4d10"
+  },
+  {
+    "task": "co2_water",
+    "group": "recheck/bench",
+    "n": 2169,
+    "tol": 0.05,
+    "sha256": "75c9d5554519e615b5dce877db3cd8e22cd9f68ce32ed9900b2b3079639e238f"
+  },
+  {
+    "task": "carbonate_vle",
+    "group": "recheck/bench",
+    "n": 188,
+    "tol": 1.0,
+    "sha256": "d6f52b1488fd8db204ba7a3e8ff92ffd28eb8eb7d57cc186989583ac9f47ffca"
+  },
+  {
+    "task": "quake_accel",
+    "group": "recheck/field",
+    "n": 176,
+    "tol": 0.02,
+    "sha256": "0c14fd79995f3ccdc16220cc48d0417f99cc3323ae08a3a57ee51efe30bef2fa"
+  },
+  {
+    "task": "gibraltar_pressure",
+    "group": "recheck/field",
+    "n": 1431,
+    "tol": 1.0,
+    "sha256": "c09b5b923e6626d96dd5cdfc9d4bf5b073de4b2af743a13d863a99ecf9a792e9"
+  },
+  {
+    "task": "norway_c14",
+    "group": "recheck/field",
+    "n": 619,
+    "tol": 10.0,
+    "sha256": "3ece99b289b10666a73e27734f27931cd6e31223240c3979176f9d708df076b0"
+  },
+  {
+    "task": "mcpeak_al",
+    "group": "recheck/instrument",
+    "n": 297,
+    "tol": 0.2,
+    "sha256": "a9fe574f7861b9d40f21f8fabc81cf016e8563f5fd2fc35cec107fade26e51c9"
+  },
+  {
+    "task": "resonator36",
+    "group": "recheck/instrument",
+    "n": 401,
+    "tol": 1.0,
+    "sha256": "7649a8546f9b34fd2acf6d156323812f998a4e2bf060d97e3bde07249bcf6c22"
+  },
+  {
+    "task": "selenate_xas",
+    "group": "recheck/instrument",
+    "n": 469,
+    "tol": 0.05,
+    "sha256": "58f12e0799f2c7f29cf32c2c9d6b99c2069c12c2f91f26befb9d64cddd35497d"
+  }
+]
